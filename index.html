@@ -6,7 +6,7 @@
 <title>CultureCode | 컬처코드</title>
 
 <!-- SEO -->
-<meta name="description" content="A consumer entertainment company. 콘텐츠·IP·팬덤·커머스를 연결합니다. 컬처코드." />
+<meta name="description" content="A global AI entertainment company. AI·스토리텔링·IP로 몰입형 인터랙티브 엔터테인먼트를 만듭니다. 컬처코드." />
 <meta name="keywords" content="CultureCode, 컬처코드, 컬쳐코드, FNDM, 팬덤, 팬덤 커머스, 컨슈머 엔터테인먼트, fandom, fandom commerce, K-POP, 케이팝, 서브컬처, subculture, anime, 애니메이션, artist IP, 아티스트 IP, entertainment commerce, 엔터테인먼트, 컬렉터블, collectibles, 굿즈, MD" />
 <meta name="author" content="CultureCode Inc." />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
@@ -18,7 +18,7 @@
 <!-- Open Graph -->
 <meta property="og:site_name" content="CultureCode inc." />
 <meta property="og:title" content="CultureCode | 컬처코드" />
-<meta property="og:description" content="A consumer entertainment company. 콘텐츠·IP·팬덤·커머스를 연결합니다." />
+<meta property="og:description" content="A global AI entertainment company. AI·스토리텔링·IP로 몰입형 인터랙티브 엔터테인먼트를 만듭니다." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://www.culturecode.co.kr/" />
 <meta property="og:image" content="https://www.culturecode.co.kr/og-image.png" />
@@ -30,10 +30,15 @@
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="CultureCode | 컬처코드" />
-<meta name="twitter:description" content="A consumer entertainment company. 콘텐츠·IP·팬덤·커머스를 연결합니다." />
+<meta name="twitter:description" content="A global AI entertainment company. AI·스토리텔링·IP로 몰입형 인터랙티브 엔터테인먼트를 만듭니다." />
 <meta name="twitter:image" content="https://www.culturecode.co.kr/og-image.png" />
 
 <meta name="theme-color" content="#ffffff" />
+
+<!-- Favicon -->
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+<link rel="icon" type="image/png" href="/favicon.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
 <!-- Search engine verification -->
 <meta name="naver-site-verification" content="e3e7ed1aeb2e6d094cbc374064dab175676e40f6" />
@@ -48,7 +53,7 @@
   "url": "https://www.culturecode.co.kr/",
   "logo": "https://www.culturecode.co.kr/logo.png",
   "image": "https://www.culturecode.co.kr/og-image.png",
-  "description": "A consumer entertainment company connecting content, IP, fandom, and commerce. Building FNDM — a global fandom-based entertainment commerce platform.",
+  "description": "A global AI entertainment company bringing together AI, storytelling, and IP to create immersive, interactive entertainment experiences. Operator of FNDM, a fandom commerce platform.",
   "slogan": "For the Real Ones.",
   "foundingLocation": {
     "@type": "Place",
@@ -236,12 +241,12 @@
     margin-bottom: 32px;
   }
 
-  /* FNDM logo placement at end of What We Do section */
-  .fndm-logo-wrap {
-    display: flex;
-    justify-content: flex-start;
-    margin-top: 24px;
-  }
+  /* Business lineup inside What We Do */
+  .biz { margin-top: 28px; }
+  .biz-fndm { margin-top: 0; }
+  .biz-fndm .fndm-logo-btn { margin-top: 20px; }
+  .biz-title { font-size: 16px; font-weight: 700; line-height: 1.4; margin-bottom: 6px; }
+  .biz-title .soon { font-size: 13px; font-weight: 400; color: var(--muted); }
   .fndm-logo-btn {
     background: none;
     border: none;
@@ -264,7 +269,6 @@
     user-select: none;
   }
   @media (max-width: 640px) {
-    .fndm-logo-wrap { margin-top: 20px; }
     .fndm-logo { width: 90px; }
   }
 
@@ -682,6 +686,7 @@
     .logo-mask { width: min(260px, 66vw); }
     h1.headline { margin-bottom: 18px; }
     .hero-body { font-size: 14px; margin-bottom: 48px; }
+    .br-d { display: none; }
     .section { margin-bottom: 44px; }
     .section p { font-size: 13px; }
     h2.section-heading { margin-bottom: 14px; }
@@ -746,30 +751,29 @@
     <h1 class="headline reveal d2"><span class="glitch-target" data-i18n="headline">For the Real Ones.</span></h1>
 
     <div class="hero-body reveal d2" data-i18n-html="hero">
-      <p>CultureCode is a <strong>consumer entertainment company</strong><br/>creating a new consumption experience for fandom culture.</p>
-      <p>We connect content, IP, fandom, and commerce<br/>to help global fans experience and own the culture they love in a deeper way.</p>
+      <p>CultureCode is a <strong>global AI entertainment company</strong> redefining <br class="br-d"/>how people experience and engage with content.</p>
+      <p>We bring together AI, storytelling, and IP to create immersive, <br class="br-d"/>interactive entertainment experiences that go beyond passive consumption.</p>
     </div>
 
     <section class="section scroll-reveal">
       <h2 class="section-heading"><span class="glitch-target" data-i18n="what_title">What We Do</span></h2>
       <div data-i18n-html="what_body">
-        <p>CultureCode connects content, IP, fandom, and commerce into one experience.</p>
-        <p>We create fandom-driven content and turn IP and brands into cultural experiences fans truly want.</p>
-        <p>Our platform, <strong>FNDM</strong>, is a global fandom-based entertainment commerce platform<br/>built for the next generation of fans.</p>
-        <p>Through subculture, artist IP, K-POP content, and fan-driven products,<br/><strong>FNDM</strong> helps global fans discover, experience, and own the culture they love.</p>
+        <p>We build entertainment fans can <strong>play, participate in, and own.</strong></p>
       </div>
-      <div class="fndm-logo-wrap">
+      <div class="biz-fndm">
+        <div data-i18n-html="what_fndm"><p>A fandom commerce platform where fans trade, collect, and own what they love.</p></div>
         <a class="fndm-logo-btn" id="fndm-trigger" href="https://www.thefndm.com" target="_blank" rel="noopener noreferrer" aria-label="FNDM">
           <img class="fndm-logo" src="fndm.svg" alt="FNDM" />
         </a>
       </div>
+      <div class="biz" data-i18n-html="what_ai"><h3 class="biz-title">AI Cinematic Play - SNACKABLE <span class="soon">(Coming soon)</span></h3><p>Interactive stories powered by AI, where your choices shape what happens next.</p></div>
     </section>
 
     <section class="section scroll-reveal">
       <h2 class="section-heading"><span class="glitch-target" data-i18n="mission_title">Our Mission</span></h2>
       <div data-i18n-html="mission_body">
-        <p>We connect global fandom culture through content and commerce.</p>
-        <p>We believe the culture fans love can expand into deeper experiences,<br/>stronger brands, and new business opportunities.</p>
+        <p><strong>From passive consumption to active participation.</strong></p>
+        <p>We connect AI-powered content, IP, and commerce so fans don’t just watch the stories they love. They become part of them.</p>
       </div>
     </section>
 
@@ -877,17 +881,19 @@
       title: 'CultureCode | 컬처코드',
       headline: 'For the Real Ones.',
       hero:
-        '<p>CultureCode is a <strong>consumer entertainment company</strong><br/>creating a new consumption experience for fandom culture.</p>' +
-        '<p>We connect content, IP, fandom, and commerce<br/>to help global fans experience and own the culture they love in a deeper way.</p>',
+        '<p>CultureCode is a <strong>global AI entertainment company</strong> redefining <br class="br-d"/>how people experience and engage with content.</p>' +
+        '<p>We bring together AI, storytelling, and IP to create immersive, <br class="br-d"/>interactive entertainment experiences that go beyond passive consumption.</p>',
       mission_title: 'Our Mission',
       mission_body:
-        '<p>Our mission is <strong>to connect global fandom culture through content and commerce.</strong></p>' +
-        '<p>CultureCode transforms fandom culture into content, commerce, and experiences. <br/>We build the bridge between what fans love and what culture can become.</p>',
+        '<p><strong>From passive consumption to active participation.</strong></p>' +
+        '<p>We connect AI-powered content, IP, and commerce so fans don’t just watch the stories they love. They become part of them.</p>',
       what_title: 'What We Do',
       what_body:
-        '<p>CultureCode connects content, IP, fandom, and commerce into one experience.</p>' +
-        '<p>Our service, <strong>FNDM</strong> is a global fandom-based entertainment commerce platform<br/>built for the next generation of fans.</p>' +
-        '<p>Through subculture, artist IP, K-POP content, and fandom-driven products,<br/><strong>FNDM</strong> helps global fans discover, experience, and own the culture they love.</p>',
+        '<p>We build entertainment fans can <strong>play, participate in, and own.</strong></p>',
+      what_fndm:
+        '<p>A fandom commerce platform where fans trade, collect, and own what they love.</p>',
+      what_ai:
+        '<h3 class="biz-title">AI Cinematic Play - SNACKABLE <span class="soon">(Coming soon)</span></h3><p>Interactive stories powered by AI, where your choices shape what happens next.</p>',
       signature: 'Team CultureCode',
       cta: 'Inquiries',
       mailSubject: 'Inquiry — culturecode',
@@ -903,17 +909,19 @@
       title: 'CultureCode | 컬처코드',
       headline: 'For the Real Ones.',
       hero:
-        '<p>컬처코드는 팬덤 문화를 위한 새로운 소비 경험을 만들어가는<br/><strong>컨슈머 엔터테인먼트 기업</strong>입니다.</p>' +
-        '<p>우리는 콘텐츠, IP, 팬덤, 커머스를 연결해 글로벌 팬들이<br/>자신이 사랑하는 문화를 더 깊게 경험하고, 소유할 수 있는 방식을 만듭니다.</p>',
+        '<p>컬처코드는 콘텐츠를 경험하고 즐기는 방식의<br/>혁신을 만들어가는 <strong>글로벌 AI 엔터테인먼트 기업</strong>입니다.</p>' +
+        '<p>AI, 스토리텔링, IP를 결합해 단순한 콘텐츠 소비를 넘어, 누구나 엔터테인먼트 세상 속에 몰입하고 직접 참여할 수 있는 새로운 엔터테인먼트 경험을 만들어갑니다.</p>',
       mission_title: 'Our Mission',
       mission_body:
-        '<p>콘텐츠와 커머스를 통해 <strong>글로벌 팬덤 문화를 연결</strong>합니다.</p>' +
-        '<p>우리는 IT 기술과 콘텐츠를 활용해 팬들이 사랑하는 문화를 <br/><strong>더 깊은 경험과 새로운 가능성</strong>으로 확장합니다.</p>',
+        '<p><strong>보는 것에서, 참여하는 것으로.</strong></p>' +
+        '<p>AI 콘텐츠와 IP, 커머스를 연결해 팬이 이야기를 보는 데 그치지 않고 그 일부가 되게 합니다.</p>',
       what_title: 'What We Do',
       what_body:
-        '<p>컬처코드는 콘텐츠, IP, 팬덤, 커머스를 하나의 경험으로 연결합니다.<br/></p>' +
-        '<p>컬처코드가 준비 중인 <strong>FNDM</strong>은 다음 세대 팬들을 위한<br/>글로벌 팬덤 기반 엔터테인먼트 커머스 플랫폼입니다.</p>' +
-        '<p><strong>FNDM</strong>은 서브컬처 IP, 애니메이션, K-POP 등 <br/> 팬들이 좋아하는 콘텐츠와 상품을 연결하여<br/>좋아하는 IP를 더욱 쉽게 <strong>발견하고, 경험하고, 소유할 수 있도록</strong> 돕습니다.</p>',
+        '<p>우리는 팬이 <strong>플레이하고, 참여하고, 소유하는</strong> 엔터테인먼트를 만듭니다.</p>',
+      what_fndm:
+        '<p>팬들이 좋아하는 것을 교환하고, 모으고, 소유하는 팬덤 커머스 플랫폼.</p>',
+      what_ai:
+        '<h3 class="biz-title">AI 시네마틱 플레이 - SNACKABLE <span class="soon">(Coming soon)</span></h3><p>채팅을 넘어, 이야기를 플레이하다.</p>',
       signature: 'Team CultureCode',
       cta: '협업 문의하기',
       mailSubject: '협업문의 — 컬처코드',
@@ -929,17 +937,19 @@
       title: 'CultureCode | 컬처코드',
       headline: 'For the Real Ones.',
       hero:
-        '<p>CultureCodeは、ファンダム文化に新しい消費体験を作る<br/><strong>コンシューマーエンターテインメント企業</strong>です。</p>' +
-        '<p>私たちはコンテンツ、IP、ファンダム、コマースをつなぎ、<br/>世界中のファンが愛する文化をより深く体験し、所有できる方法を生み出します。</p>',
+        '<p>CultureCodeは、人々がコンテンツを体験し、楽しむ方法を再定義する<strong>グローバルAIエンターテインメント企業</strong>です。</p>' +
+        '<p>私たちはAI、ストーリーテリング、IPを融合し、受動的な消費を超えた没入型でインタラクティブなエンターテインメント体験を生み出します。</p>',
       mission_title: 'Our Mission',
       mission_body:
-        '<p>私たちのミッションは、<strong>コンテンツとコマースを通じて世界のファンダム文化をつなぐこと。</strong></p>' +
-        '<p>CultureCodeはファンダム文化をコンテンツ、コマース、そして新しい体験へと拡張し、<br/>ファンが愛するものと、文化が成りうる姿の橋渡しをします。</p>',
+        '<p><strong>観るだけの体験から、参加する体験へ。</strong></p>' +
+        '<p>AIコンテンツ、IP、コマースをつなぎ、ファンが愛する物語をただ観るだけでなく、その一部になれるようにします。</p>',
       what_title: 'What We Do',
       what_body:
-        '<p>CultureCodeはコンテンツ、IP、ファンダム、コマースを<strong>ひとつの体験につなぎます。</strong></p>' +
-        '<p>私たちが準備中の<strong>FNDM</strong>は、次世代ファンのための<br/>グローバル・ファンダムベースのエンターテインメント・コマースプラットフォームです。</p>' +
-        '<p><strong>FNDM</strong>はK-POP、サブカルチャーIP、アニメなど、<br/>ファンダム由来のプロダクトを中心に、世界中のファンが愛する文化を<br/>発見し、体験し、所有できるようサポートします。</p>',
+        '<p>私たちは、ファンが<strong>プレイし、参加し、所有できる</strong>エンターテインメントを作ります。</p>',
+      what_fndm:
+        '<p>ファンが好きなものを交換し、集め、所有できるファンダムコマースプラットフォーム。</p>',
+      what_ai:
+        '<h3 class="biz-title">AIシネマティックプレイ - SNACKABLE <span class="soon">(Coming soon)</span></h3><p>あなたの選択で物語が変わる、AIインタラクティブストーリー。</p>',
       signature: 'Team CultureCode',
       cta: 'お問い合わせ',
       mailSubject: 'お問い合わせ — culturecode',
@@ -955,17 +965,19 @@
       title: 'CultureCode | 컬처코드',
       headline: 'For the Real Ones.',
       hero:
-        '<p>CultureCode是一家为粉丝文化创造全新消费体验的<br/><strong>消费者娱乐公司</strong>。</p>' +
-        '<p>我们连接内容、IP、粉丝群与商业,<br/>让全球粉丝以更深的方式体验并拥有他们所热爱的文化。</p>',
+        '<p>CultureCode是一家<strong>全球AI娱乐公司</strong>,重新定义人们体验内容、与内容互动的方式。</p>' +
+        '<p>我们融合AI、故事叙述与IP,打造超越被动消费的沉浸式互动娱乐体验。</p>',
       mission_title: 'Our Mission',
       mission_body:
-        '<p>我们的使命是<strong>通过内容与商业,连接全球粉丝文化。</strong></p>' +
-        '<p>CultureCode将粉丝文化延伸至内容、商业与全新体验,<br/>在粉丝所爱与文化所能成就之间,搭建桥梁。</p>',
+        '<p><strong>从被动观看,到主动参与。</strong></p>' +
+        '<p>我们连接AI内容、IP与商业,让粉丝不只是观看所爱的故事,更成为故事的一部分。</p>',
       what_title: 'What We Do',
       what_body:
-        '<p>CultureCode将内容、IP、粉丝群与商业<strong>融合为一种体验。</strong></p>' +
-        '<p>我们正在筹备的<strong>FNDM</strong>,是为下一代粉丝打造的<br/>全球粉丝向娱乐商业平台。</p>' +
-        '<p><strong>FNDM</strong>以K-POP、亚文化IP、动漫等粉丝向产品为核心,<br/>帮助全球粉丝发现、体验并拥有他们所热爱的文化。</p>',
+        '<p>我们打造让粉丝可以<strong>玩、参与并拥有</strong>的娱乐。</p>',
+      what_fndm:
+        '<p>让粉丝交换、收藏并拥有所爱之物的粉丝商业平台。</p>',
+      what_ai:
+        '<h3 class="biz-title">AI影像互动剧 - SNACKABLE <span class="soon">(Coming soon)</span></h3><p>由AI驱动的互动故事,你的选择决定接下来的剧情。</p>',
       signature: 'Team CultureCode',
       cta: '联系我们',
       mailSubject: '咨询 — culturecode',
